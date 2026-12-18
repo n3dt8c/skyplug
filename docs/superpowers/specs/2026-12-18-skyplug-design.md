@@ -1,4 +1,4 @@
-# Design: skydive-for-all – Skydive/Sky Computer Use for every AI agent
+# Design: skyplug – Skydive/Sky Computer Use for every AI agent
 
 Date: 2026-12-18
 Status: draft for builder check
@@ -68,7 +68,7 @@ people and other agents.
   The version must be discovered dynamically, never hardcoded.
 - Adapter state dir `~/.direct-computer-use` (overridable via
   `CODEX_COMPUTER_USE_HOME`).
-- Working name `skydive-for-all` (folder and npm package); renameable.
+- Working name `skyplug` (folder and npm package); renameable.
 - Docs language: English (widest reach for a public GitHub repo). CLI output
   English. A German quickstart can be added later.
 
@@ -84,11 +84,11 @@ people and other agents.
 ## Product shape (v1)
 
 ```
-skydive-for-all/
+skyplug/
   README.md            # explainer + quickstart
   LICENSE              # MIT
   docs/
-    superpowers/specs/2026-12-18-skydive-for-all-design.md
+    superpowers/specs/2026-12-18-skyplug-design.md
     research/skydive-sky-research.md   # what we learned (sources, findings)
   src/
     cli.ts             # bin entry
@@ -150,7 +150,7 @@ Known danger points for the builder:
 ## Success criteria
 
 On a Mac with ChatGPT.app (opened once), Node >= 22 and a supported client:
-`npx skydive-for-all init --client opencode` followed by a client restart makes
+`npx skyplug init --client opencode` followed by a client restart makes
 computer use work (`cua.getState()` returns the app inventory), and `doctor`
 explains any failure in plain language.
 

@@ -1,8 +1,14 @@
-# skydive-for-all
+# skyplug
 
 Use OpenAI's **Skydive** (internally **Sky**) computer use from any MCP-capable AI client on macOS - explained, enabled, and verified by one CLI.
 
+**Goal:** make Skydive's computer use available from any MCP client on macOS - especially where the official rollout excludes you. At launch that meant: private Pro users in the EEA, UK and Switzerland (Germany included) got no access, while US users and ChatGPT Business premium seats did.
+
+**Status:** v0.1.0, **alpha** - personal project, tested on one Mac only. Expect breakage on other setups.
+
 > Independent project. Not produced or endorsed by OpenAI. It relies on components installed by the official ChatGPT macOS app and on an experimental runtime interface that may change or break at any time.
+>
+> **Personal project:** built and used by one person (`n3dt8c`) on a single Mac - it works there, and it was used before Skydive was officially available in Germany/EU through this local runtime path. How it behaves on other Macs, ChatGPT versions or setups is untested. No support, no guarantees.
 
 ## What is Skydive / Sky / Computer Use?
 
@@ -14,6 +20,8 @@ The service is signed by OpenAI (Team ID `2DC432GLL2`) and only accepts callers 
 
 Officially, computer use access is gated by account plan and region - at launch, private Pro users in the EEA, UK and Switzerland were excluded, while ChatGPT Business premium seats got it worldwide. The gate sits in ChatGPT's product layer, not in the local service: the signed components ship on every Mac with the ChatGPT app. The MIT-licensed MCP adapter [`codex-computer-use-mcp`](https://github.com/tmustier/codex-computer-use-mcp) starts the same signed runtime directly, without going through ChatGPT's account check.
 
+This project was born from that exclusion: its author in Germany used Skydive through this local runtime path before OpenAI made it officially available there.
+
 Making that work by hand means finding the version-dependent runtime settings, patching the enabled surfaces, pointing the adapter at an override, and registering the MCP server in each client. This CLI automates all of it - with backups, diffs and a dry-run instead of blind edits.
 
 ## Quickstart
@@ -24,8 +32,8 @@ Requirements: macOS on Apple Silicon, Node >= 22, the ChatGPT macOS app installe
 git clone <this repo>        # or npm install from a local checkout
 npm install && npm run build && npm link
 
-skydive-for-all init --client opencode   # or: claude, cursor, generic
-skydive-for-all doctor
+skyplug init --client opencode   # or: claude, cursor, generic
+skyplug doctor
 ```
 
 Restart your client afterwards. `init` will:

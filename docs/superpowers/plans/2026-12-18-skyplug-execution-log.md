@@ -1,10 +1,10 @@
-# SDD ledger — plan: docs/superpowers/plans/2026-12-18-skydive-for-all.md
+# SDD ledger — plan: docs/superpowers/plans/2026-12-18-skyplug.md
 
 ## Setup
 
 - Branch: feat/v0.1.0 (new repo, no commits yet; worktree not possible without a commit)
-- Workspace: .superpowers/sdd/2026-12-18-skydive-for-all/
-- Spec: docs/superpowers/specs/2026-12-18-skydive-for-all-design.md (read)
+- Workspace: .superpowers/sdd/2026-12-18-skyplug/
+- Spec: docs/superpowers/specs/2026-12-18-skyplug-design.md (read)
 - .gitignore created now with `node_modules/`, `dist/`, `*.bak-*`, `.superpowers/` so the workspace stays ignored.
 - Strategy: Native execution (user chose).
 
@@ -37,7 +37,7 @@ Task 6: complete (commits none, tests: npm test → 16 pass, 0 fail)
 Task 7: complete (commits none, tests: npm test → 19 pass, 0 fail; print-config smoke ok)
 Task 8: complete (commits none, tests: npm test → 22 pass, 0 fail; doctor smoke ok)
 Task 8: Ruling: discoverChatGpt/runChecks got optional appDirs and checkAdapter injection — the plan tests would see the real /Applications/ChatGPT.app and the slow npx adapter on this Mac, making them non-deterministic — cost if wrong: tests may not cover the real-machine default paths (covered by the doctor smoke test).
-Task 9: complete (commits none, tests: npm test → 23 pass, 0 fail; skydive-for-all test exits 0 with adapter status)
+Task 9: complete (commits none, tests: npm test → 23 pass, 0 fail; skyplug test exits 0 with adapter status)
 Task 10: complete (commits none, tests: npm test → 25 pass, 0 fail)
 Task 11: complete (commits none, tests: npm test → 25 pass, 0 fail; doctor exit 0; init --dry-run lists edits and writes nothing)
 Final: fixed Critical 1 (client edits unbacked) — central backup in setJsoncValue, redundant backup removed from settings.ts; test "backs up the file before changing it, never on a no-op" RED→GREEN, suite 26/26

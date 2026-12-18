@@ -1,10 +1,10 @@
 {
-  "name": "skydive-for-all",
+  "name": "skyplug",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "bin": {
-    "skydive-for-all": "dist/cli.js"
+    "skyplug": "dist/cli.js"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",

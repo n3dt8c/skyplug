@@ -58,10 +58,10 @@ export function parseArgs(argv: string[]): ParsedArgs {
 }
 
 function printUsage(stream: NodeJS.WriteStream = process.stdout): void {
-  stream.write(`skydive-for-all - Skydive/Sky computer use for every MCP client
+  stream.write(`skyplug - Skydive/Sky computer use for every MCP client
 
 Usage:
-  skydive-for-all <command> [options]
+  skyplug <command> [options]
 
 Commands:
   init          Configure Sky override and register the MCP server in clients
@@ -91,7 +91,7 @@ async function main(argv: string[]): Promise<number> {
 
   switch (args.command) {
     case "version":
-      console.log("skydive-for-all 0.1.0");
+      console.log("skyplug 0.1.0");
       return 0;
     case "init":
       return await runInit({

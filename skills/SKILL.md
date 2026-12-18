@@ -1,13 +1,13 @@
-# Skill: skydive-for-all (macOS computer use for MCP agents)
+# Skill: skyplug (macOS computer use for MCP agents)
 
 Use when an agent needs to control native macOS apps (click, type, read the screen) through the Sky Computer Use runtime, or when setting up / diagnosing computer use for MCP clients.
 
 ## Setup
 
 ```bash
-skydive-for-all init --client <opencode|claude|cursor|generic>
-skydive-for-all doctor     # diagnose prerequisites
-skydive-for-all test       # adapter answers?
+skyplug init --client <opencode|claude|cursor|generic>
+skyplug doctor     # diagnose prerequisites
+skyplug test       # adapter answers?
 ```
 
 Then restart the client. The MCP server `computer-use` exposes `cua_repl` (`js`, `js_reset`) and `computer_use_status`.

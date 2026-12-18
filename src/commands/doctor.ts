@@ -128,7 +128,7 @@ export async function runChecks(opts: CheckOptions): Promise<Check[]> {
       id: "override-file",
       status: "fail",
       detail: `${overridePath} missing`,
-      hint: "Run: skydive-for-all init",
+      hint: "Run: skyplug init",
     });
   } else {
     const surfaces = readSurfaces(overridePath);
@@ -159,7 +159,7 @@ export async function runChecks(opts: CheckOptions): Promise<Check[]> {
             id: "override-file",
             status: "fail",
             detail: `${overridePath} missing: ${missing.join(", ")}`,
-            hint: "Run: skydive-for-all init",
+            hint: "Run: skyplug init",
           },
     );
   }
@@ -170,7 +170,7 @@ export async function runChecks(opts: CheckOptions): Promise<Check[]> {
       id: "adapter-config",
       status: "fail",
       detail: `${adapterConfigPath} missing`,
-      hint: "Run: skydive-for-all init",
+      hint: "Run: skyplug init",
     });
   } else {
     const cfg = readJsonc(adapterConfigPath) as { cuaReplConfigPath?: string };
@@ -181,7 +181,7 @@ export async function runChecks(opts: CheckOptions): Promise<Check[]> {
             id: "adapter-config",
             status: "fail",
             detail: `cuaReplConfigPath is ${cfg.cuaReplConfigPath ?? "unset"}`,
-            hint: "Run: skydive-for-all init",
+            hint: "Run: skyplug init",
           },
     );
   }
