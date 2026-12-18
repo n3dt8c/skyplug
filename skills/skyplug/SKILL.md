@@ -1,3 +1,8 @@
+---
+name: skyplug
+description: Enable, diagnose and verify Skydive/Sky computer use for MCP clients on macOS, and drive native macOS apps (click, type, read the screen) through the Sky Computer Use runtime. Use when computer use setup is broken or an agent needs to operate Mac apps.
+---
+
 # Skill: skyplug (macOS computer use for MCP agents)
 
 Use when an agent needs to control native macOS apps (click, type, read the screen) through the Sky Computer Use runtime, or when setting up / diagnosing computer use for MCP clients.
