@@ -11,6 +11,12 @@
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 [![Not affiliated with OpenAI](https://img.shields.io/badge/not%20affiliated%20with-OpenAI-lightgrey)](#disclaimer)
 
+[![GitHub stars](https://img.shields.io/github/stars/n3dt8c/skyplug?style=social)](https://github.com/n3dt8c/skyplug/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/n3dt8c/skyplug)](https://github.com/n3dt8c/skyplug/forks)
+[![GitHub issues](https://img.shields.io/github/issues/n3dt8c/skyplug)](https://github.com/n3dt8c/skyplug/issues)
+[![Last commit](https://img.shields.io/github/last-commit/n3dt8c/skyplug)](https://github.com/n3dt8c/skyplug/commits/main)
+[![Release](https://img.shields.io/github/v/release/n3dt8c/skyplug?include_prereleases)](https://github.com/n3dt8c/skyplug/releases)
+
 One command sets up OpenAI's **Skydive** computer use for any MCP-capable AI client - with backups, a dry-run, and a doctor that tells you what's wrong.
 
 </div>
@@ -153,3 +159,7 @@ Independent project, **not produced or endorsed by OpenAI**. It relies on compon
 ## 📄 License
 
 [AGPL-3.0](LICENSE) - strong copyleft: modified versions and network services built on it must stay open.
+
+## ⭐ Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=n3dt8c/skyplug&type=Date)](https://star-history.com/#n3dt8c/skyplug&Date)
