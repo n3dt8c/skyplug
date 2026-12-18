@@ -111,6 +111,7 @@ Restart your client afterwards.
 | `skyplug init [--client <id>]... [--dry-run] [--yes]` | Enable Sky and register the MCP server in clients |
 | `skyplug doctor` | Diagnose prerequisites (platform, ChatGPT app, settings, override, adapter) |
 | `skyplug test` | Verify the adapter answers |
+| `skyplug serve` | Run the computer-use MCP server on stdio (use skyplug itself as the MCP server) |
 | `skyplug restore [--yes]` | Restore the newest backups of touched config files |
 | `skyplug print-config [--client <id>]` | Print ready-made config snippets |
 
@@ -121,6 +122,11 @@ Restart your client afterwards.
 | OpenCode | `opencode` | `~/.config/opencode/opencode.jsonc` |
 | Claude Code | `claude` | `~/.claude.json` |
 | Cursor | `cursor` | `~/.cursor/mcp.json` |
+| Gemini CLI | `gemini` | `~/.gemini/settings.json` |
+| VS Code / Copilot | `vscode` | `~/.copilot/mcp-config.json` |
+| Windsurf / Devin Desktop | `windsurf` | `~/.config/devin/mcp_config.json` |
+| Zed | `zed` | `~/.config/zed/settings.json` |
+| Codex CLI | `codex` | `~/.codex/config.toml` |
 | Any MCP client | `generic` | prints a snippet |
 
 ## 🤖 Agent skill

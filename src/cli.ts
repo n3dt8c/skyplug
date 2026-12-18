@@ -11,9 +11,18 @@ import { runDoctor } from "./commands/doctor.ts";
 import { runTestCommand } from "./commands/test.ts";
 import { defaultRestoreFiles, runRestore } from "./commands/restore.ts";
 import { runInit } from "./commands/init.ts";
+import { runServe } from "./commands/serve.ts";
 import { createInterface } from "node:readline/promises";
 
-export type Command = "init" | "doctor" | "test" | "restore" | "print-config" | "help" | "version";
+export type Command =
+  | "init"
+  | "doctor"
+  | "test"
+  | "serve"
+  | "restore"
+  | "print-config"
+  | "help"
+  | "version";
 
 export interface ParsedArgs {
   command: Command;
@@ -22,7 +31,7 @@ export interface ParsedArgs {
   yes: boolean;
 }
 
-const COMMANDS = new Set(["init", "doctor", "test", "restore", "print-config", "help"]);
+const COMMANDS = new Set(["init", "doctor", "test", "serve", "restore", "print-config", "help"]);
 
 export function parseArgs(argv: string[]): ParsedArgs {
   let parsed;
@@ -67,6 +76,7 @@ Commands:
   init          Configure Sky override and register the MCP server in clients
   doctor        Diagnose prerequisites
   test          Verify the computer-use adapter answers
+  serve         Run the computer-use MCP server on stdio
   restore       Restore the newest backups of touched config files
   print-config  Print ready-made config snippets per client
 
@@ -103,6 +113,8 @@ async function main(argv: string[]): Promise<number> {
       });
     case "test":
       return await runTestCommand();
+    case "serve":
+      return await runServe();
     case "restore": {
       const stateDir = process.env.CODEX_COMPUTER_USE_HOME ?? join(homedir(), ".direct-computer-use");
       const files = defaultRestoreFiles(stateDir, homedir());
