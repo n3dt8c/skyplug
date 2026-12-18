@@ -123,6 +123,14 @@ Restart your client afterwards.
 | Cursor | `cursor` | `~/.cursor/mcp.json` |
 | Any MCP client | `generic` | prints a snippet |
 
+## 🤖 Agent skill
+
+The repo ships a standard `SKILL.md` - install it into your agent with:
+
+```bash
+npx skills add n3dt8c/skyplug
+```
+
 ## ⚙️ How it works
 
 ```
