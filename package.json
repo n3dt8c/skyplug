@@ -1,6 +1,6 @@
 {
   "name": "skyplug",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "bin": {
@@ -25,5 +25,6 @@
     "typescript": "^5.7.0",
     "@types/node": "^22.0.0"
   },
-  "author": "n3dt8c"
+  "author": "n3dt8c",
+  "license": "AGPL-3.0-only"
 }

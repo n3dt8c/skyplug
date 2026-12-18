@@ -8,7 +8,7 @@
 [![Platform: macOS](https://img.shields.io/badge/platform-macOS%20(Apple%20Silicon)-blue)](#requirements)
 [![Node: >=22](https://img.shields.io/badge/node-%3E%3D22-green)](#requirements)
 [![Protocol: MCP](https://img.shields.io/badge/protocol-MCP-purple)](#supported-clients)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 [![Not affiliated with OpenAI](https://img.shields.io/badge/not%20affiliated%20with-OpenAI-lightgrey)](#disclaimer)
 
 One command sets up OpenAI's **Skydive** computer use for any MCP-capable AI client - with backups, a dry-run, and a doctor that tells you what's wrong.
@@ -152,4 +152,4 @@ Independent project, **not produced or endorsed by OpenAI**. It relies on compon
 
 ## 📄 License
 
-[MIT](LICENSE)
+[AGPL-3.0](LICENSE) - strong copyleft: modified versions and network services built on it must stay open.
