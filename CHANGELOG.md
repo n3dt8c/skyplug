@@ -7,6 +7,7 @@ Alle nennenswerten Änderungen an diesem Projekt. Format nach
 ## [Unreleased]
 
 - README: dynamische Badges und Star-History
+- README: Hinweis, die Computernutzung in der ChatGPT-App manuell zu aktivieren
 - TODO.md mit offenen Fäden
 
 ## [0.1.1] - 2026-12-18

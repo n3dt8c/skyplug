@@ -78,6 +78,12 @@ Doing that by hand means finding the version-dependent runtime settings, patchin
 - **Node >= 22**
 - The **ChatGPT macOS app**, installed and opened at least once (so it writes its Computer Use settings)
 
+> **Recommended:** enable computer use manually in the ChatGPT app first:
+> **Settings → Computer use (Computernutzung) → "Any App" (Beliebige App)**.
+> With the toggle on, ChatGPT writes the `computer` surface into its own runtime settings and everything is consistent. skyplug also works without it (it forces the surface through the adapter override), but manual activation is the officially supported path.
+>
+> ![ChatGPT settings - Computer use](docs/assets/chatgpt-computernutzung.png)
+
 ## 🚀 Quickstart
 
 ```bash
