@@ -101,7 +101,7 @@ async function main(argv: string[]): Promise<number> {
 
   switch (args.command) {
     case "version":
-      console.log("skyplug 0.1.0");
+      console.log("skyplug 0.1.1");
       return 0;
     case "init":
       return await runInit({
